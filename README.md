@@ -14,17 +14,23 @@ bad-antics, NullSec Framework, web hacking tools, bug bounty tools, security sca
 [![GitHub](https://img.shields.io/badge/GitHub-bad--antics-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bad-antics)
 [![License](https://img.shields.io/badge/License-NWEB--XXX-red?style=for-the-badge)](LICENSE)
 
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)]()
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)]()
+[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)]()
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)]()
+
 ```
-     ▓█████▄  ██▀███   ██▓ ██▓███      █     █░▓█████  ▄▄▄▄   
-     ▒██▀ ██▌▓██ ▒ ██▒▓██▒▓██░  ██▒   ▓█░ █ ░█░▓█   ▀ ▓█████▄ 
-     ░██   █▌▓██ ░▄█ ▒▒██▒▓██░ ██▓▒   ▒█░ █ ░█ ▒███   ▒██▒ ▄██
-     ░▓█▄   ▌▒██▀▀█▄  ░██░▒██▄█▓▒ ▒   ░█░ █ ░█ ▒▓█  ▄ ▒██░█▀  
-     ░▒████▓ ░██▓ ▒██▒░██░▒██▒ ░  ░   ░░██▒██▓ ░▒████▒░▓█  ▀█▓
-      ▒▒▓  ▒ ░ ▒▓ ░▒▓░░▓  ▒▓▒░ ░  ░   ░ ▓░▒ ▒  ░░ ▒░ ░░▒▓███▀▒
-     ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-     █░░ FUZZING ░░░ SQLI ░░░ XSS ░░░ PARAMS ░░░ CRAWL ░░░░░░█
-     ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-                        bad-antics
+    ███▄    █  █    ██  ██▓     ██▓      ██████ ▓█████  ▄████▄  
+    ██ ▀█   █  ██  ▓██▒▓██▒    ▓██▒    ▒██    ▒ ▓█   ▀ ▒██▀ ▀█  
+   ▓██  ▀█ ██▒▓██  ▒██░▒██░    ▒██░    ░ ▓██▄   ▒███   ▒▓█    ▄ 
+   ▓██▒  ▐▌██▒▓▓█  ░██░▒██░    ▒██░      ▒   ██▒▒▓█  ▄ ▒▓▓▄ ▄██▒
+   ▒██░   ▓██░▒▒█████▓ ░██████▒░██████▒▒██████▒▒░▒████▒▒ ▓███▀ ░
+   ░ ▒░   ▒ ▒ ░▒▓▒ ▒ ▒ ░ ▒░▓  ░░ ▒░▓  ░▒ ▒▓▒ ▒ ░░░ ▒░ ░░ ░▒ ▒  ░
+     ░    ░    ░   ░   ░         ░            ░   ░   ░        
+   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+   █░░░░░░░░░░░░░░░░░░░ W E B ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█
+   ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+                       bad-antics
 ```
 
 ### 🔓 **[Join discord.gg/killers](https://discord.gg/killers)** for premium features!
