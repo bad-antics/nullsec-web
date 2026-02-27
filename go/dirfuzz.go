@@ -1,7 +1,7 @@
 /*
  * DirFuzz - High-Performance Directory Fuzzer
- * Author: bad-antics | GitHub: bad-antics | Discord: discord.gg/killers
- * License: NWEB-XXX (Get key at discord.gg/killers)
+ * Author: bad-antics | GitHub: bad-antics | Discord: x.com/AnonAntics
+ * License: NWEB-XXX (Get key at x.com/AnonAntics)
  *
  *     ▓█████▄  ██▀███   ██▓ ██▓███      █████▒█    ██ ▒███████▒▒███████▒
  *     ▒██▀ ██▌▓██ ▒ ██▒▓██▒▓██░  ██▒  ▓██   ▒ ██  ▓██▒▒ ▒ ▒ ▄▀░▒ ▒ ▒ ▄▀░
@@ -329,7 +329,7 @@ func main() {
 
 	if *version {
 		fmt.Printf("DirFuzz v%s\n", VERSION)
-		fmt.Println("github.com/bad-antics | discord.gg/killers")
+		fmt.Println("github.com/bad-antics | x.com/AnonAntics")
 		return
 	}
 
@@ -350,7 +350,7 @@ func main() {
 		fmt.Println("  dirfuzz -u https://target.com -w common.txt")
 		fmt.Println("  dirfuzz -u https://target.com -w dirs.txt -x php,html -t 100")
 		fmt.Println("  dirfuzz -u https://target.com -w big.txt -fc 404,403 -o found.txt")
-		fmt.Println("\nGet premium at discord.gg/killers")
+		fmt.Println("\nGet premium at x.com/AnonAntics")
 		return
 	}
 
